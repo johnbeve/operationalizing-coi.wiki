@@ -56,6 +56,10 @@ Nick Tran
     * yes
     * Move Patterns Appendix to new doc.
     * Move Tools sections to new doc.
+* AI topics
+  * Several definitions
+  * Reference materials mentioned
+  * CCO team for additional information
 * Minutes
   * post them on GitHub
 
